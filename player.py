@@ -48,6 +48,11 @@ class Player(CircleShape):
             # Shoot when holding SPACE
             )
         
+        if keys[pygame.K_LSHIFT]:
+            self.move(dt * 1.1 
+            # Move faster when holding L-SHIFT
+            )
+        
         self.shot_cooldown -= dt
 
     def rotate(self, dt: float) -> None:
